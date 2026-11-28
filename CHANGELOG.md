@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.12](https://github.com/openhandlehq/openhandle-go/compare/v1.2.11...v1.2.12) (2026-11-28)
+
+
+### Features
+
+* sync API contract ([7e42d4e](https://github.com/openhandlehq/openhandle-go/commit/7e42d4e298da4b39f78f970ce0b47905a7b9dc78))
+* sync SDK source ([b349245](https://github.com/openhandlehq/openhandle-go/commit/b349245d778fa5ca2eb210296a0af0610c24fa99))
+
 ## [1.2.11](https://github.com/openhandlehq/openhandle-go/compare/v1.2.10...v1.2.11) (2026-11-23)
 
 
